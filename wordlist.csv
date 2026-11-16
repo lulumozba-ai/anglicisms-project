@@ -1,0 +1,28 @@
+word,domain,french_alternative,search_forms,alt_forms,notes
+email,technological,courriel,email|emails|e-mail|e-mails,courriel|courriels,6 sources
+software,technological,logiciel,software|softwares,logiciel|logiciels,3 sources
+spam,technological,pourriel,spam|spams|spamming,pourriel|pourriels,2 sources
+hashtag,technological,mot-dièse,hashtag|hashtags,mot-dièse|mots-dièses,† second source is Ashrafova
+selfie,technological,autoportrait,selfie|selfies,autoportrait|autoportraits,† second source is Ashrafova; alternative is mildly ambiguous (painting)
+podcast,technological,,podcast|podcasts,,"† second source is Ashrafova; only French alternative found is Quebec-only (balado), dropped"
+blog,technological,,blog|blogs,,† second source is Ashrafova; alternative (bloc) too ambiguous
+wi-fi,technological,,wi-fi|wifi,,† second source is Ashrafova
+web,technological,,web,,alternative (Toile) too ambiguous
+hardware,technological,,hardware,,alternative (matériel) too ambiguous; expect low counts
+walkman,technological,baladeur,walkman|walkmans,baladeur|baladeurs,3 sources; expect low counts
+brainstorming,shared,remue-méninges,brainstorming,remue-méninges,4 sources
+marketing,shared,mercatique,marketing,mercatique,3 sources
+coaching,shared,,coaching,,2 sources
+start-up,shared,jeune pousse,start-up|startup|start-ups|startups,jeune pousse|jeunes pousses,† second source is Ashrafova; multi-word alternative
+feedback,shared,,feedback,,† second source is Ashrafova
+week-end,cultural,,week-end|weekend|week-ends|weekends,,Quebec-only alternative (fin de semaine) dropped
+shopping,cultural,,shopping,,Quebec-only alternative (magasinage) dropped
+tee-shirt,cultural,,tee-shirt|tee-shirts|t-shirt|t-shirts,,no alternative
+jogging,cultural,,jogging,,Quebec-only alternative (trotter) dropped
+camping,cultural,,camping|campings,,no alternative
+fast-food,cultural,restauration rapide,fast-food|fast-foods|fastfood,restauration rapide,multi-word alternative
+junk food,cultural,malbouffe,junk food,malbouffe,multi-word anglicism
+snack,cultural,,snack|snacks,,no alternative
+serial killer,cultural,tueur en série,serial killer|serial killers,tueur en série|tueurs en série,multi-word
+brunch,cultural,,brunch|brunchs|brunches,,† second source is Ashrafova
+best of,cultural,,best of,,multi-word; often in titles
